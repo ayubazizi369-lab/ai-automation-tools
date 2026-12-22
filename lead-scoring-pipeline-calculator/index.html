@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead Scoring Calculator &amp; Mini-CRM Pipeline Value Estimator</title>
+<meta name="description" content="Free lead scoring tool and mini-CRM pipeline calculator. Paste an enquiry to get a Hot, Warm or Cold score with reasons, draft a reply, move deals on a Kanban board and estimate pipeline value.">
+<link rel="canonical" href="https://ayubazizi369-lab.github.io/ai-automation-tools/lead-scoring-pipeline-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ayub Azizi Digital Tools">
+<meta property="og:title" content="Lead Scoring Calculator &amp; Mini-CRM Pipeline Value Estimator">
+<meta property="og:description" content="Free lead scoring tool and mini-CRM pipeline calculator. Paste an enquiry to get a Hot, Warm or Cold score with reasons, draft a reply, move deals on a Kanban board and estimate pipeline value.">
+<meta property="og:url" content="https://ayubazizi369-lab.github.io/ai-automation-tools/lead-scoring-pipeline-calculator/">
+<meta property="og:image" content="https://ayubazizi369-lab.github.io/ai-automation-tools/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lead Scoring Calculator &amp; Mini-CRM Pipeline Value Estimator">
+<meta name="twitter:description" content="Free lead scoring tool and mini-CRM pipeline calculator. Paste an enquiry to get a Hot, Warm or Cold score with reasons, draft a reply, move deals on a Kanban board and estimate pipeline value.">
+<meta name="twitter:image" content="https://ayubazizi369-lab.github.io/ai-automation-tools/assets/og-cover.png">
+<meta name="theme-color" content="#0f6e6b">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Lead Scoring Calculator & Mini-CRM Pipeline Value Estimator", "url": "https://ayubazizi369-lab.github.io/ai-automation-tools/lead-scoring-pipeline-calculator/", "description": "Free lead scoring tool and mini-CRM pipeline calculator. Paste an enquiry to get a Hot, Warm or Cold score with reasons, draft a reply, move deals on a Kanban board and estimate pipeline value.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Ayub Azizi Digital", "url": "https://payhip.com/AyubAziziDigital"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the lead scoring demo decide Hot, Warm or Cold?", "acceptedAnswer": {"@type": "Answer", "text": "It uses transparent keyword rules on the enquiry text: signs of budget, urgency, a clear project or service, and a business name or role add points, while vague or very short messages score low. The score and each reason are shown so you can see why. It is a rule-based illustration, not the AI scoring in LeadDesk."}}, {"@type": "Question", "name": "How is pipeline value calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Open pipeline value is leads per month multiplied by the share that are qualified, multiplied by your close rate and average deal value. The recovered value estimates deals currently lost because replies are slow: leads per month times the share answered late, times the share of those lost to a faster competitor, times close rate and deal value, adjusted by the share you expect to recover."}}, {"@type": "Question", "name": "Does LeadDesk send replies automatically?", "acceptedAnswer": {"@type": "Answer", "text": "No. LeadDesk drafts a Friendly, Concise or Proposal-focused reply that you review and edit. You can copy it into Gmail or Outlook, or send it with Send approved reply if SMTP or Resend is configured. It never sends email automatically."}}, {"@type": "Question", "name": "Where can leads come from?", "acceptedAnswer": {"@type": "Answer", "text": "LeadDesk captures enquiries from its public inquiry form, an embeddable iframe version of the form, or JSON sent to its intake webhook from tools such as Zapier, Make or an email-forwarding webhook."}}, {"@type": "Question", "name": "Is the enquiry I paste stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. Scoring happens in your browser and the text is not stored or sent anywhere."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Free tools", "item": "https://ayubazizi369-lab.github.io/ai-automation-tools/"}, {"@type": "ListItem", "position": 2, "name": "Lead Scoring & Pipeline Calculator", "item": "https://ayubazizi369-lab.github.io/ai-automation-tools/lead-scoring-pipeline-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../"><span class="mark" aria-hidden="true">AA</span><span>Ayub Azizi Digital<small>Free tools for small businesses</small></span></a>
+<nav class="nav" aria-label="Primary"><a href="../">Home</a><a href="../ai-chatbot-roi-calculator/">Chatbot ROI</a><a href="../whatsapp-telegram-bot-flow-builder/">Bot Flow Builder</a><a href="../lead-scoring-pipeline-calculator/" aria-current="page">Lead Pipeline</a><a href="../products/">Products</a><a class="store" href="https://payhip.com/AyubAziziDigital" rel="noopener">Payhip store</a></nav>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../">Free tools</a> / Lead scoring &amp; pipeline calculator</nav>
+<h1>Lead scoring calculator and mini-CRM pipeline estimator</h1>
+<p class="lead">Paste a website enquiry to see whether it looks Hot, Warm or Cold and why, get a reply draft, move sample deals across a Kanban pipeline, and estimate what your open pipeline is worth.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap tool">
+<div class="panel">
+<h2>1. Score an enquiry</h2>
+<label for="l-text">Enquiry message</label>
+<textarea id="l-text" rows="6" style="margin-top:6px">Hi, I'm the operations manager at Brightside Dental. We need a new booking website with online payments for our three clinics. Our budget is around $6,000 and we'd like to launch before March. Could you send a proposal this week?</textarea>
+<div class="quick" id="l-samples" style="padding:10px 0 0" aria-label="Sample enquiries">
+  <button type="button" data-s="hot">Hot sample</button>
+  <button type="button" data-s="warm">Warm sample</button>
+  <button type="button" data-s="cold">Cold sample</button>
+</div>
+<div class="actions" style="margin-top:14px"><button class="btn btn-primary" type="button" id="l-score">Score this lead</button></div>
+<div class="score-box" id="l-result" aria-live="polite"></div>
+</div>
+<div class="panel">
+<h2>2. Reply draft</h2>
+<div class="segmented" role="group" aria-label="Draft tone"><button type="button" data-tone="friendly" aria-pressed="true">Friendly</button><button type="button" data-tone="concise" aria-pressed="false">Concise</button><button type="button" data-tone="proposal" aria-pressed="false">Proposal-focused</button></div>
+<div class="draft" id="l-draft" aria-live="polite"></div>
+<div class="actions" style="margin-top:12px"><button class="btn btn-ghost" type="button" id="l-copy">Copy draft</button></div>
+<p class="note" id="l-status" role="status"></p>
+<p class="note">Rule-based preview. LeadDesk uses your chosen AI model, or its Demo Mode, to qualify leads with budget, urgency, service, a summary and the reasoning behind each score.</p>
+</div>
+</div></section>
+
+<section class="section-alt"><div class="wrap">
+<h2>3. Mini-CRM pipeline board</h2>
+<p class="lead">Sample deals. Use each card's menu to move it to another stage, as on the LeadDesk Kanban board.</p>
+<div class="kanban" id="kanban" aria-label="Pipeline board"></div>
+<p class="note" id="k-summary" style="margin-top:10px" aria-live="polite"></p>
+</div></section>
+
+<section><div class="wrap">
+<h2>4. Pipeline value calculator</h2>
+<div class="tool calc">
+<form class="panel fields" id="pv" onsubmit="return false">
+<div class="field"><label for="p-leads">Enquiries per month</label><input id="p-leads" type="number" min="0" step="1" value="40"></div>
+<div class="field"><label for="p-qual">Enquiries that are qualified (%)</label><input id="p-qual" type="number" min="0" max="100" step="5" value="50"></div>
+<div class="field"><label for="p-close">Qualified leads that become clients (%)</label><input id="p-close" type="number" min="0" max="100" step="1" value="25"></div>
+<div class="field"><label for="p-value">Average deal value ($)</label><input id="p-value" type="number" min="0" step="100" value="3500"></div>
+<div class="field"><label for="p-late">Enquiries answered late today (%)</label><input id="p-late" type="number" min="0" max="100" step="5" value="30"></div>
+<div class="field"><label for="p-lost">Late enquiries lost to a faster reply (%)</label><input id="p-lost" type="number" min="0" max="100" step="5" value="40"></div>
+<div class="field"><label for="p-rec">Of those, share you could win back with faster follow-up (%)</label><input id="p-rec" type="number" min="0" max="100" step="5" value="50"></div>
+<div class="field"><label for="p-mins">Minutes spent reading and qualifying each enquiry</label><input id="p-mins" type="number" min="0" step="1" value="12"></div>
+<div class="field"><label for="p-cost">Your hourly cost ($)</label><input id="p-cost" type="number" min="0" step="1" value="45"></div>
+</form>
+<div class="panel results" aria-live="polite">
+<div class="result"><div class="k">Qualified leads per month</div><div class="v" id="po-q">–</div></div>
+<div class="result"><div class="k">Expected new clients per month</div><div class="v" id="po-c">–</div></div>
+<div class="result big"><div class="k">Expected revenue from enquiries per month</div><div class="v" id="po-rev">–</div></div>
+<div class="result"><div class="k">Deals lost to slow replies per month</div><div class="v" id="po-lost">–</div></div>
+<div class="result"><div class="k">Revenue you could win back per month</div><div class="v" id="po-rec">–</div></div>
+<div class="result"><div class="k">Hours spent qualifying enquiries per month</div><div class="v" id="po-h">–</div></div>
+<p class="formula">Qualified = enquiries × qualified %. Clients = qualified × close rate. Revenue = clients × deal value. Lost deals = enquiries × answered late × lost to faster reply × qualified % × close rate. Win-back = lost deals × share recovered × deal value. Hours = enquiries × minutes ÷ 60.</p>
+</div>
+</div>
+</div></section>
+
+<section class="section-alt"><div class="wrap two">
+<div>
+<h2>Answer the best leads first</h2>
+<p>When enquiries arrive from a website form, email and webhooks, the hard part is knowing which ones deserve a reply within the hour. Scoring each lead by budget, urgency and fit lets a small team reply to serious buyers first, while colder enquiries still get a polite answer.</p>
+<p>Keeping every deal on one board, from New Lead to Won or Lost, also shows where proposals stall.</p>
+</div>
+<figure class="shot"><img src="../assets/leaddesk-pipeline.webp" width="1280" height="800" loading="lazy" alt="Screenshot of the LeadDesk pipeline board with five stages"><figcaption>The LeadDesk pipeline: New Lead, Qualified, Proposal Sent, Won and Lost.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+<div class="product-cta">
+<div><h2>LeadDesk: AI Lead &amp; Inbox Assistant + Mini-CRM</h2><p>Capture website and webhook enquiries, score each lead Hot, Warm or Cold with AI, draft replies for your approval, and track deals on a Kanban pipeline. Self-hosted with Docker.</p><div class="price">$79</div></div>
+<div><ul><li>Public form, iframe embed or webhook intake</li><li>Reply drafts you review before sending</li><li>CSV export, Demo Mode or your own AI key</li></ul><a class="btn btn-primary" href="https://payhip.com/b/5SqUD" rel="noopener">Get LeadDesk on Payhip</a></div>
+</div>
+</div></section>
+
+<section class="section-alt"><div class="wrap"><h2>Questions about lead scoring</h2><div class="faq"><details><summary>How does the lead scoring demo decide Hot, Warm or Cold?</summary><p>It uses transparent keyword rules on the enquiry text: signs of budget, urgency, a clear project or service, and a business name or role add points, while vague or very short messages score low. The score and each reason are shown so you can see why. It is a rule-based illustration, not the AI scoring in LeadDesk.</p></details><details><summary>How is pipeline value calculated?</summary><p>Open pipeline value is leads per month multiplied by the share that are qualified, multiplied by your close rate and average deal value. The recovered value estimates deals currently lost because replies are slow: leads per month times the share answered late, times the share of those lost to a faster competitor, times close rate and deal value, adjusted by the share you expect to recover.</p></details><details><summary>Does LeadDesk send replies automatically?</summary><p>No. LeadDesk drafts a Friendly, Concise or Proposal-focused reply that you review and edit. You can copy it into Gmail or Outlook, or send it with Send approved reply if SMTP or Resend is configured. It never sends email automatically.</p></details><details><summary>Where can leads come from?</summary><p>LeadDesk captures enquiries from its public inquiry form, an embeddable iframe version of the form, or JSON sent to its intake webhook from tools such as Zapier, Make or an email-forwarding webhook.</p></details><details><summary>Is the enquiry I paste stored?</summary><p>No. Scoring happens in your browser and the text is not stored or sent anywhere.</p></details></div>
+<p style="margin-top:24px">Next: <a href="../ai-chatbot-roi-calculator/">AI chatbot ROI calculator</a> · <a href="../whatsapp-telegram-bot-flow-builder/">WhatsApp &amp; Telegram bot flow builder</a></p>
+</div></section>
+
+<script>
+(function(){
+  var samples = {
+    hot: "Hi, I'm the operations manager at Brightside Dental. We need a new booking website with online payments for our three clinics. Our budget is around $6,000 and we'd like to launch before March. Could you send a proposal this week?",
+    warm: "Hello, I run a small architecture studio and we're thinking about refreshing our portfolio website sometime this year. Could you tell me roughly what something like that costs?",
+    cold: "hi do you make websites"
+  };
+  var ta = document.getElementById('l-text');
+  var tone = 'friendly';
+  var money = new Intl.NumberFormat('en-US', {style:'currency', currency:'USD', maximumFractionDigits:0});
+  function score(text){
+    var t = text.toLowerCase(); var pts = 0; var reasons = [];
+    var budget = t.match(/[$£€]\s?\d[\d,.]*\s?(k)?|\b\d+(\.\d+)?\s?k\b|\bbudget\b/);
+    if (budget) {
+      var amt = 0; var m = t.match(/[$£€]\s?(\d[\d,.]*)\s?(k)?/);
+      if (m) { amt = parseFloat(m[1].replace(/,/g,'')) * (m[2] ? 1000 : 1); }
+      else { var k = t.match(/\b(\d+(\.\d+)?)\s?k\b/); if (k) amt = parseFloat(k[1]) * 1000; }
+      if (amt >= 3000) { pts += 3; reasons.push("Budget mentioned: about " + money.format(amt)); }
+      else if (amt > 0) { pts += 2; reasons.push("Smaller budget mentioned: about " + money.format(amt)); }
+      else { pts += 2; reasons.push("Mentions a budget"); }
+    } else { reasons.push("No budget mentioned"); }
+    if (/urgent|asap|this week|immediately|right away|before (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)|by (monday|friday|next week|the end)|deadline|launch/.test(t)) { pts += 2; reasons.push("Shows urgency or a deadline"); }
+    if (/proposal|quote|estimate|pricing|price|cost|costs|hire|contract/.test(t)) { pts += 2; reasons.push("Asks for a proposal, quote or pricing"); }
+    if (/website|booking|shop|store|app|crm|chatbot|bot|system|dashboard|redesign|automation|integration|seo/.test(t)) { pts += 1; reasons.push("Describes a clear project"); }
+    if (/\b(manager|director|owner|founder|ceo|clinic|studio|agency|company|ltd|llc|inc|firm|practice|we need|we are|we're|our)\b/.test(t)) { pts += 1; reasons.push("Business or decision-maker context"); }
+    if (text.trim().split(/\s+/).length < 8) { pts -= 2; reasons.push("Very short message with few details"); }
+    var label = pts >= 6 ? 'HOT' : pts >= 3 ? 'WARM' : 'COLD';
+    return {pts: Math.max(pts,0), label: label, reasons: reasons};
+  }
+  function service(text){
+    var t = text.toLowerCase();
+    var list = [["booking","booking system"],["website","website project"],["shop","online shop"],["store","online store"],["chatbot","chatbot"],["crm","CRM setup"],["app","app project"],["redesign","redesign"]];
+    for (var i=0;i<list.length;i++) if (t.indexOf(list[i][0]) >= 0) return list[i][1];
+    return "project";
+  }
+  function draft(text, s){
+    var svc = service(text);
+    var open = s.label === 'HOT' ? "Thanks for the detailed enquiry." : s.label === 'WARM' ? "Thanks for getting in touch." : "Thanks for your message.";
+    if (tone === 'concise') return open + " I can help with your " + svc + ". Could you share your ideal timeline and budget range? I'll reply with next steps and availability.";
+    if (tone === 'proposal') return open + " Based on what you described, I'd suggest a short call to confirm the scope of your " + svc + ", then I'll send a written proposal covering deliverables, timeline and a fixed price.\n\nWould a 20-minute call on Tuesday or Thursday suit you?";
+    return open + " It sounds like an exciting " + svc + ", and I'd be glad to help.\n\nTo make sure I understand what you need, could you tell me a little more about your must-have features and any examples you like? Once I have that, I'll put together a clear outline with timeline and cost.\n\nBest wishes";
+  }
+  var last = null;
+  function run(){
+    var text = ta.value; var s = score(text); last = s;
+    var box = document.getElementById('l-result');
+    box.innerHTML = '';
+    var h = document.createElement('div'); h.style.display='flex'; h.style.gap='10px'; h.style.alignItems='center';
+    var tag = document.createElement('span'); tag.className = 'tag ' + s.label; tag.textContent = s.label;
+    var sc = document.createElement('strong'); sc.textContent = 'Score ' + s.pts + ' points';
+    h.appendChild(tag); h.appendChild(sc); box.appendChild(h);
+    var ul = document.createElement('ul'); ul.style.margin='8px 0 0'; ul.style.paddingLeft='18px';
+    s.reasons.forEach(function(r){ var li = document.createElement('li'); li.textContent = r; ul.appendChild(li); });
+    box.appendChild(ul);
+    var next = document.createElement('p'); next.className='note'; next.style.margin='8px 0 0';
+    next.textContent = s.label === 'HOT' ? 'Suggested action: reply within the hour and offer a call.' : s.label === 'WARM' ? 'Suggested action: reply today with helpful detail and a question about budget or timing.' : 'Suggested action: send a short, friendly reply asking what they need.';
+    box.appendChild(next);
+    document.getElementById('l-draft').textContent = draft(text, s);
+  }
+  document.getElementById('l-score').addEventListener('click', run);
+  ta.addEventListener('input', run);
+  document.getElementById('l-samples').addEventListener('click', function(e){ var b = e.target.closest('button[data-s]'); if (b) { ta.value = samples[b.getAttribute('data-s')]; run(); } });
+  document.querySelectorAll('.segmented button[data-tone]').forEach(function(b){
+    b.addEventListener('click', function(){
+      tone = b.getAttribute('data-tone');
+      document.querySelectorAll('.segmented button[data-tone]').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      run();
+    });
+  });
+  document.getElementById('l-copy').addEventListener('click', function(){
+    var st = document.getElementById('l-status'); var txt = document.getElementById('l-draft').textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function(){ st.textContent='Draft copied.'; }, function(){ st.textContent='Copy was blocked by the browser.'; });
+    else st.textContent = 'Copy is not supported in this browser.';
+  });
+  run();
+
+  var stages = ["New Lead","Qualified","Proposal Sent","Won","Lost"];
+  var deals = [
+    {n:"Noah Berg", c:"Helio Analytics", v:4200, s:"WARM", st:0},
+    {n:"Jonah Patel", c:"Brightside Dental", v:6000, s:"HOT", st:0},
+    {n:"Marcus Chen", c:"Freightly", v:28000, s:"HOT", st:0},
+    {n:"Elena Vasquez", c:"Harbor & Pine Legal", v:6000, s:"WARM", st:1},
+    {n:"Dr. Amira Hassan", c:"Northstar Family Clinic", v:13500, s:"HOT", st:1},
+    {n:"Priya Shah", c:"Lumen & Oak", v:8500, s:"WARM", st:2},
+    {n:"Sofia Alvarez", c:"Marigold Bakery Co.", v:6200, s:"HOT", st:3},
+    {n:"Chris Nguyen", c:"Atlas Field Services", v:0, s:"COLD", st:4}
+  ];
+  var board = document.getElementById('kanban');
+  function render(focusIdx){
+    board.innerHTML = '';
+    stages.forEach(function(stage, si){
+      var col = document.createElement('div'); col.className='col';
+      var inStage = deals.map(function(d,i){return [d,i];}).filter(function(x){return x[0].st===si;});
+      var h = document.createElement('h4'); h.innerHTML = ''; var hs = document.createElement('span'); hs.textContent = stage; var hc = document.createElement('span'); hc.textContent = inStage.length; h.appendChild(hs); h.appendChild(hc); col.appendChild(h);
+      inStage.forEach(function(x){
+        var d = x[0], i = x[1];
+        var card = document.createElement('div'); card.className='card';
+        var row = document.createElement('div'); row.className='row';
+        var nm = document.createElement('strong'); nm.textContent = d.n;
+        var tg = document.createElement('span'); tg.className='tag ' + d.s; tg.textContent = d.s;
+        row.appendChild(nm); row.appendChild(tg); card.appendChild(row);
+        var co = document.createElement('div'); co.className='co'; co.textContent = d.c; card.appendChild(co);
+        var vv = document.createElement('div'); vv.textContent = d.v ? money.format(d.v) : '–'; card.appendChild(vv);
+        var sel = document.createElement('select'); sel.setAttribute('aria-label', 'Move ' + d.n + ' to stage'); sel.dataset.i = i;
+        stages.forEach(function(s2, j){ var o = document.createElement('option'); o.value = j; o.textContent = j === si ? 'Move to…' : s2; if (j===si) o.selected = true; sel.appendChild(o); });
+        sel.addEventListener('change', function(){ deals[i].st = parseInt(sel.value,10); render(i); });
+        card.appendChild(sel);
+        col.appendChild(card);
+      });
+      board.appendChild(col);
+    });
+    var open = deals.filter(function(d){ return d.st < 3; }).reduce(function(a,d){ return a + d.v; }, 0);
+    var won = deals.filter(function(d){ return d.st === 3; }).reduce(function(a,d){ return a + d.v; }, 0);
+    document.getElementById('k-summary').textContent = 'Open pipeline (New Lead to Proposal Sent): ' + money.format(open) + ' · Won: ' + money.format(won);
+    if (focusIdx !== undefined) { var f = board.querySelector('select[data-i="' + focusIdx + '"]'); if (f) f.focus(); }
+  }
+  render();
+
+  var ids = ['p-leads','p-qual','p-close','p-value','p-late','p-lost','p-rec','p-mins','p-cost'];
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; }
+  function pc(id){ return Math.min(num(id),100)/100; }
+  var nf1 = new Intl.NumberFormat('en-US', {maximumFractionDigits:1});
+  function calc(){
+    var leads = num('p-leads');
+    var qual = leads * pc('p-qual');
+    var clients = qual * pc('p-close');
+    var rev = clients * num('p-value');
+    var lost = leads * pc('p-late') * pc('p-lost') * pc('p-qual') * pc('p-close');
+    var rec = lost * pc('p-rec') * num('p-value');
+    var h = leads * num('p-mins') / 60;
+    document.getElementById('po-q').textContent = nf1.format(qual);
+    document.getElementById('po-c').textContent = nf1.format(clients);
+    document.getElementById('po-rev').textContent = money.format(rev);
+    document.getElementById('po-lost').textContent = nf1.format(lost);
+    document.getElementById('po-rec').textContent = money.format(rec);
+    document.getElementById('po-h').textContent = nf1.format(h) + ' h (' + money.format(h * num('p-cost')) + ')';
+  }
+  ids.forEach(function(id){ document.getElementById(id).addEventListener('input', calc); });
+  calc();
+})();
+</script>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div>Free browser tools by Ayub Azizi Digital. Calculations run in your browser; nothing you type is sent anywhere.<br>Estimates only. Your own numbers will differ.</div>
+<nav aria-label="Footer"><a href="../ai-chatbot-roi-calculator/">Chatbot ROI</a><a href="../whatsapp-telegram-bot-flow-builder/">Bot Flow Builder</a><a href="../lead-scoring-pipeline-calculator/">Lead Pipeline</a><a href="../products/">Products</a><a href="https://payhip.com/AyubAziziDigital" rel="noopener">All products on Payhip</a></nav>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayubazizi369-lab.github.io/ai-automation-tools/sitemap.xml
